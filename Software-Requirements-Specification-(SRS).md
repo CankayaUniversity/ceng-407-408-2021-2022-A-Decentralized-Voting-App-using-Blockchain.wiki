@@ -1,39 +1,39 @@
 # Contents
 
-- 1\. [INTRODUCTION.](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#1-introduction)
-  - 1.1 [Purpose of This Document](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#11-purpose-of-this-document)
-  - 1.2 [Scope of the Project](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#12-scope-of-the-project)
-  - 1.3 [Glossary](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#13-glossary)
-  - 1.4 [References](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#14-references)
-- 2\. [PRODUCT PERSPECTIVE](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#2-product-perspective)
-  - 2.1 [User Characteristics](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#21-user-characteristics)
-    - 2.1.1 [Admin](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#211-admin)
-    - 2.1.1 [Voter](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#212-voter)
-    - 2.1.1 [Candidates](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#211-candidates)
-  - 2.2 [Overview Requirements](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#22-overview-requirements)
-- 3\. [SPECIFIC REQUIREMENTS](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#3-specific-requirements)
-  - 3.1 [Interface Requirements](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#31-interface-requirements)
-    - 3.1.1 [User Interfaces](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#311-candidates)
-    - 3.1.2 [Hardware Interfaces](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#312-hardware-interfaces)
-    - 3.1.3 [Software Interfaces](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#313-software-interfaces)
-    - 3.1.4 [Communication Interfaces](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#314-communications-interfaces)
-  - 3.2 [Detailed Description of Functional Requirements](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#32-detailed-description-of-functional-requirements)
-    - 3.2.1 [Functional Requirements of the VoterRegistration](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#321-functional-requirements-of-the-voterregistration)
-    - 3.2.2 [Functional Requirements of the ApproveVoter](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#322-functional-requirements-of-the-approvevoter)
-    - 3.2.3 [Functional Requirements of the CreateCandidateAccount](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#323-functional-requirements-of-the-createcandidateaccount)
-    - 3.2.4 [Functional Requirements of the LogInOut](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#324-functional-requirements-of-the-loginout)
-    - 3.2.5 [Functional Requirements of the Voting](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#325-functional-requirements-of-the-voting)
-    - 3.2.6 [Functional Requirements of the CurrentVote](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#326-functional-requirements-of-the-currentvote)
-    - 3.2.7 [Functional Requirements of the RemainingTime](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#327-functional-requirements-of-the-remainingtime)
-    - 3.2.8 [Functional Requirements of the ElectionResult](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#328-functional-requirements-of-the-electionresult)
-    - 3.2.9 [Functional Requirements of the CountingVotes](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#329-functional-requirements-of-the-countingvotes)
-  - 3.3 [Detailed Description of Functional Requirements](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#33-detailed-description-of-nonfunctional-requirements)
-    - 3.3.1 [Nonfunctional Requirements of the System Capacity](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#331-nonfunctional-requirements-of-the-system-capacity)
-    - 3.3.2 [Nonfunctional Requirements of the Choosing Browser](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#332-nonfunctional-requirements-of-the-choosing-browser)
-    - 3.3.3 [Nonfunctional Requirements of the System Requirements](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#333-nonfunctional-requirements-of-the-system-requirements)
-    - 3.3.4 [Nonfunctional Requirements of the Voting Time](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#334-nonfunctional-requirements-of-the-voting-time)
-- 4\. [DEVELOPING USE CASE](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#4-developing-use-case)
-  - 4.1 [DIAGRAM](https://github.com/huseyinsenkaya/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#41-diagram)
+- 1\. [INTRODUCTION.](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#1-introduction)
+  - 1.1 [Purpose of This Document](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#11-purpose-of-this-document)
+  - 1.2 [Scope of the Project](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#12-scope-of-the-project)
+  - 1.3 [Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#13-glossary)
+  - 1.4 [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#14-references)
+- 2\. [PRODUCT PERSPECTIVE](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#2-product-perspective)
+  - 2.1 [User Characteristics](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#21-user-characteristics)
+    - 2.1.1 [Admin](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#211-admin)
+    - 2.1.1 [Voter](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#212-voter)
+    - 2.1.1 [Candidates](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#211-candidates)
+  - 2.2 [Overview Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#22-overview-requirements)
+- 3\. [SPECIFIC REQUIREMENTS](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#3-specific-requirements)
+  - 3.1 [Interface Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#31-interface-requirements)
+    - 3.1.1 [User Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#311-candidates)
+    - 3.1.2 [Hardware Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#312-hardware-interfaces)
+    - 3.1.3 [Software Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#313-software-interfaces)
+    - 3.1.4 [Communication Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#314-communications-interfaces)
+  - 3.2 [Detailed Description of Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#32-detailed-description-of-functional-requirements)
+    - 3.2.1 [Functional Requirements of the VoterRegistration](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#321-functional-requirements-of-the-voterregistration)
+    - 3.2.2 [Functional Requirements of the ApproveVoter](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#322-functional-requirements-of-the-approvevoter)
+    - 3.2.3 [Functional Requirements of the CreateCandidateAccount](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#323-functional-requirements-of-the-createcandidateaccount)
+    - 3.2.4 [Functional Requirements of the LogInOut](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#324-functional-requirements-of-the-loginout)
+    - 3.2.5 [Functional Requirements of the Voting](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#325-functional-requirements-of-the-voting)
+    - 3.2.6 [Functional Requirements of the CurrentVote](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#326-functional-requirements-of-the-currentvote)
+    - 3.2.7 [Functional Requirements of the RemainingTime](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#327-functional-requirements-of-the-remainingtime)
+    - 3.2.8 [Functional Requirements of the ElectionResult](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#328-functional-requirements-of-the-electionresult)
+    - 3.2.9 [Functional Requirements of the CountingVotes](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#329-functional-requirements-of-the-countingvotes)
+  - 3.3 [Detailed Description of Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#33-detailed-description-of-nonfunctional-requirements)
+    - 3.3.1 [Nonfunctional Requirements of the System Capacity](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#331-nonfunctional-requirements-of-the-system-capacity)
+    - 3.3.2 [Nonfunctional Requirements of the Choosing Browser](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#332-nonfunctional-requirements-of-the-choosing-browser)
+    - 3.3.3 [Nonfunctional Requirements of the System Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#333-nonfunctional-requirements-of-the-system-requirements)
+    - 3.3.4 [Nonfunctional Requirements of the Voting Time](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#334-nonfunctional-requirements-of-the-voting-time)
+- 4\. [DEVELOPING USE CASE](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#4-developing-use-case)
+  - 4.1 [DIAGRAM](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#41-diagram)
 
 # 1 INTRODUCTION
 
@@ -47,7 +47,7 @@ functions. It includes all the phases that the project will go through and the p
 users on the project and their functions. This document is intended for system end users,
 system architects and system developers.
 
-## 1.2 Scope of the Project
+## 1.2 Purpose of This Document
 
 Users who vote in traditional elections are not sure of the accuracy of the election results.
 While not sure of its accuracy, it also deciphers transparency and confidentiality. Traditional
@@ -95,7 +95,7 @@ DVS, is based on an online voting platform. There are voters who will benefit fr
 system, users who are candidates to win in the elections, and the admin who manages the
 system
 
-- ### 2.1.1 Admin
+- ### 2.1.1 User Characteristics
 
   | Admin       |                                                                                                   |
   | ----------- | ------------------------------------------------------------------------------------------------- |
@@ -367,4 +367,3 @@ Events:
    approval, he must contact the election administration.
 
 ## 4.1 DIAGRAM
-![diagram](https://user-images.githubusercontent.com/47068465/145644900-9b8228a7-b408-4921-959c-fb13a4755bba.jpg)
