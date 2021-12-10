@@ -367,3 +367,4 @@ Events:
    approval, he must contact the election administration.
 
 ## 4.1 DIAGRAM
+![diagram](https://user-images.githubusercontent.com/47068465/145644900-9b8228a7-b408-4921-959c-fb13a4755bba.jpg)
