@@ -133,7 +133,7 @@ database. These:
 
 ## 3.1 Use Case Diagram
 
-![Use Case Diagram]()
+![useCaseDiagram](https://user-images.githubusercontent.com/47068465/147838476-435387b0-9088-4fd2-a584-49e9ebb9ad64.jpg)
 
 ## 3.2 Architecture Design of DVS
 
@@ -315,26 +315,26 @@ Flow of Events:
 
 ## 3.3 Class Diagram
 
-![Class Diagram]()
+![classDiagram](https://user-images.githubusercontent.com/47068465/147838486-9c6e8aba-b549-4c50-8b7f-ee43b6550d05.jpg)
 
 ## 3.4 Activity Diagram
 
-![Activity Diagram]()
+![activityDiagram](https://user-images.githubusercontent.com/47068465/147838493-f304e22e-e088-42c0-8242-49756529a0f9.jpg)
 
 # 4 USER INTERFACE DESIGN
 
 ## 4.1 DVS Home Page
-  ![DVS Home Page 1]()
-  ![DVS Home Page 2]()
+![dvsHomePage1](https://user-images.githubusercontent.com/47068465/147838500-cb9d467d-09c1-4bc1-9ed2-ac4041ff8dfe.jpg)
+![dvsHomePage2](https://user-images.githubusercontent.com/47068465/147838502-fc20ede6-ec6a-450c-813e-a4d03e5e5bf2.jpg)  ![DVS Home Page 2]()
 
 ## 4.2 DVS Login-Sign Up-Contact
-  ![DVS Login-Sign Up-Contact]()
+![dvsLogin](https://user-images.githubusercontent.com/47068465/147838519-80171e15-840f-47bc-98a6-0e29a70bf939.jpg)
 
 ## 4.3 DVS Voting Page
-  ![DVS Voting Page]()
+![dvsVotingPage](https://user-images.githubusercontent.com/47068465/147838520-fa6f152f-1d23-4529-9e5f-baae5c327e69.jpg)
 
 ## 4.4 DVS Election Result Page
-  ![DVS Election Result Page]()
+![dvsElectionResultPage](https://user-images.githubusercontent.com/47068465/147838521-e17c7913-8674-4793-9764-d0d8609a0c1b.jpg)
 
 # REFERENCES
 
