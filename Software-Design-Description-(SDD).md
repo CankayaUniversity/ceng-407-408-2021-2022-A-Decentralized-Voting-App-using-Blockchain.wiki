@@ -316,6 +316,7 @@ Flow of Events:
 ## 3.3 Class Diagram
 
 ![classDiagram](https://user-images.githubusercontent.com/47068465/147838486-9c6e8aba-b549-4c50-8b7f-ee43b6550d05.jpg)
+
 As shown in Figure 2, the diagram symbolizes the connection between the systems in the
 DVS project. The Admin class assumes the role of administrator in the system and is
 responsible for managing the profiles of other voters and candidate users who will benefit
@@ -337,6 +338,7 @@ announcement of votes using the server class.
 ## 3.4 Activity Diagram
 
 ![activityDiagram](https://user-images.githubusercontent.com/47068465/147838493-f304e22e-e088-42c0-8242-49756529a0f9.jpg)
+
 Figure 3 shows how scenario creation works as an activity diagram. In the first step, the
 voter registers to the system. The information entered by the users is saved on the server.
 Another step is to create the MetaMask wallet, through which the user will vote, and a
@@ -356,6 +358,7 @@ election is announced by the admin.
 
 ## 4.2 DVS Login-Sign Up-Contact
 ![dvsLogin](https://user-images.githubusercontent.com/47068465/147838519-80171e15-840f-47bc-98a6-0e29a70bf939.jpg)
+
 Login, Sign Up and Contact options are available on the home page of our Online Voting
 site. When the Login option is clicked, the user logs into the system by entering their
 Metamask information, user name and password. When the Sign Up option is clicked, it is
@@ -364,11 +367,13 @@ information is accessed in order to contact the system admin.
 
 ## 4.3 DVS Voting Page
 ![dvsVotingPage](https://user-images.githubusercontent.com/47068465/147838520-fa6f152f-1d23-4529-9e5f-baae5c327e69.jpg)
+
 Another page is the voting page. At this stage, click on the 'vote' box under the candidate
 to be selected. Since the votes cast cannot be withdrawn, there will be no return to this page.
 
 ## 4.4 DVS Election Result Page
 ![dvsElectionResultPage](https://user-images.githubusercontent.com/47068465/147838521-e17c7913-8674-4793-9764-d0d8609a0c1b.jpg)
+
 On this page, where the election results will be announced, the candidate with the most
 votes is displayed with their information.
 
