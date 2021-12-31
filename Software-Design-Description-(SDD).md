@@ -352,7 +352,7 @@ election is announced by the admin.
 
 ## 4.1 DVS Home Page
 ![dvsHomePage1](https://user-images.githubusercontent.com/47068465/147838500-cb9d467d-09c1-4bc1-9ed2-ac4041ff8dfe.jpg)
-![dvsHomePage2](https://user-images.githubusercontent.com/47068465/147838502-fc20ede6-ec6a-450c-813e-a4d03e5e5bf2.jpg)  ![DVS Home Page 2]()
+![dvsHomePage2](https://user-images.githubusercontent.com/47068465/147838502-fc20ede6-ec6a-450c-813e-a4d03e5e5bf2.jpg)
 
 ## 4.2 DVS Login-Sign Up-Contact
 ![dvsLogin](https://user-images.githubusercontent.com/47068465/147838519-80171e15-840f-47bc-98a6-0e29a70bf939.jpg)
