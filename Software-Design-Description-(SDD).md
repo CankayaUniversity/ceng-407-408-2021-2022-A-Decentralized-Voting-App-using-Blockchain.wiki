@@ -339,7 +339,7 @@ announcement of votes using the server class.
 
 ![activityDiagram](https://user-images.githubusercontent.com/47068465/147838493-f304e22e-e088-42c0-8242-49756529a0f9.jpg)
 
-Figure 3 shows how scenario creation works as an activity diagram. In the first step, the
+This figure shows how scenario creation works as an activity diagram. In the first step, the
 voter registers to the system. The information entered by the users is saved on the server.
 Another step is to create the MetaMask wallet, through which the user will vote, and a
 blockchain is created for each user, thanks to MetaMask. In this way, an environment is
