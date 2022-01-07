@@ -1,0 +1,1 @@
+[Blokvote](https://huseyinsenkaya.github.io/graduation-project-website/)
