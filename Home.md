@@ -1,7 +1,7 @@
 # Advisor
 - [Ayşe Nurdan SARAN](http://www.cankaya.edu.tr/akademik_birimler/cv/Dr.%C3%96%C4%9Fr.%C3%9CyesiAy%C5%9FeNurdanSARAN.html)
 
-# A Decentralized Voting App Using Blockchain
+# Team Members
 
 Group Members:
 - (201711073) Buse ZENGİN([@zbuseze](https://github.com/zbuseze))
