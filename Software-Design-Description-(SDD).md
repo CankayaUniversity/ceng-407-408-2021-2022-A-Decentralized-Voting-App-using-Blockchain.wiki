@@ -1,30 +1,30 @@
 # Contents
 
-- 1\. [INTRODUCTION.](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#1-introduction)
-  - 1.1 [Purpose](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#11-purpose)
-  - 1.2 [Scope](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#12-scope)
-  - 1.3 [Overview](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#13-overview)
-  - 1.4 [Definitions and Acronyms](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#14-definitions-and-acronyms)
-- 2\. [SYSTEM OVERVIEW](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#2-system-overview)
-- 3\. [SYSTEM DESIGN](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#3-system-design)
-  - 3.1 [Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#31-use-case-diagram)
-  - 3.2 [Architecture Design of DVS](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#32-architecture-design-of-dvs)
-    - 3.2.1 [RegisterRecord](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#321-registerrecord)
-    - 3.2.2 [ApproveVoter](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#322-approvevoter)
-    - 3.2.3 [CreateCandidateAccount](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#323-createcandidateaccount)
-    - 3.2.4 [LogInOut](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#324-loginout)
-    - 3.2.5 [Voting](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#325-voting)
-    - 3.2.6 [CurrentVote](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#326-currentvote)
-    - 3.2.7 [RemainingTime](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#327-remainingtime)
-    - 3.2.8 [CountingVotes](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#328-countingvotes)
-    - 3.2.9 [ElectionResult](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#329-electionresult)
-  - 3.3 [Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#33-class-diagram)
-  - 3.4 [Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#34-activity-diagram)
-- 4\. [USER INTERFACE DESIGN](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#4-user-interface-design)
-  - 4.1 [DVS Homepage](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#41-dvs-home-page)
-  - 4.2 [DVS Login-Sign Up-Contact](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#42-dvs-login-sign-up-contact)
-  - 4.3 [DVS Voting Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#43-dvs-voting-page)
-  - 4.4 [DVS Election Result Page](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#44-dvs-election-result-page)
+- 1\. [INTRODUCTION.](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#1-introduction>)
+  - 1.1 [Purpose](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#11-purpose>)
+  - 1.2 [Scope](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#12-scope>)
+  - 1.3 [Overview](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#13-overview>)
+  - 1.4 [Definitions and Acronyms](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#14-definitions-and-acronyms>)
+- 2\. [SYSTEM OVERVIEW](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#2-system-overview>)
+- 3\. [SYSTEM DESIGN](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#3-system-design>)
+  - 3.1 [Use Case Diagram](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#31-use-case-diagram>)
+  - 3.2 [Architecture Design of DVS](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#32-architecture-design-of-dvs>)
+    - 3.2.1 [RegisterRecord](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#321-registerrecord>)
+    - 3.2.2 [ApproveVoter](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#322-approvevoter>)
+    - 3.2.3 [CreateCandidateAccount](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#323-createcandidateaccount>)
+    - 3.2.4 [LogInOut](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#324-loginout>)
+    - 3.2.5 [Voting](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#325-voting>)
+    - 3.2.6 [CurrentVote](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#326-currentvote>)
+    - 3.2.7 [RemainingTime](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#327-remainingtime>)
+    - 3.2.8 [CountingVotes](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#328-countingvotes>)
+    - 3.2.9 [ElectionResult](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#329-electionresult>)
+  - 3.3 [Class Diagram](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#33-class-diagram>)
+  - 3.4 [Activity Diagram](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#34-activity-diagram>)
+- 4\. [USER INTERFACE DESIGN](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#4-user-interface-design>)
+  - 4.1 [DVS Homepage](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#41-dvs-home-page>)
+  - 4.2 [DVS Login-Sign Up-Contact](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#42-dvs-login-sign-up-contact>)
+  - 4.3 [DVS Voting Page](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#43-dvs-voting-page>)
+  - 4.4 [DVS Election Result Page](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#44-dvs-election-result-page>)
 - [REFERENCES]()
 
 # 1 INTRODUCTION
@@ -89,14 +89,17 @@ fourth section.
 
 ## 1.4 Definitions and Acronyms
 
-| TERM     | DEFINITION                   |
-| -------- | ---------------------------- |
-| DVS      | Decentralized Voting System  |
-| EC       | Election Candidate           |
-| Ganache  | Personal Ethereum Blockchain |
-| Truffle  | Development Environment      |
-| MetaMask | Cryptocurrency Wallet        |
-| Ethereum | Blockchain                   |
+| TERM      | DEFINITION                       |
+| --------- | -------------------------------- |
+| DVS       | Decentralized Voting System      |
+| EC        | Election Candidate               |
+| Hardhat   | Ethereum Development Environment |
+| React     | Javascript Library               |
+| MetaMask  | Cryptocurrency Wallet            |
+| Ethereum  | Blockchain                       |
+| Next.js   | React Framework                  |
+| Ethers.js | Javascript Library               |
+| Infura    | Blockchain Development Platform  |
 
 # 2 SYSTEM OVERVIEW
 
@@ -108,48 +111,50 @@ department server and the Decentralized Voting System database will hold the inf
 be created and accessed. There are nine Record Tables to keep this information in the
 database. These:
 
-1. Voter Registration: The ID/ and password required for registration can be kept.
-2. ConfirmVoter: User account information is verified by the admin.
-3. CreateCandidateAccount : Creates a candidate profile to be a candidate for manager
-   selection.
-4. LogInOut: will do the job to log in and out of the system.
-5. Voting : Voting is convenient with the voting function.
-6. CurrentVote: The current state of the votes is processed from this function.
-7. Remaining Time: Election is continued until the end of the voting.
+1. Register: User’s information and MetaMask wallet are required for registration can be kept.
+2. ConfirmVoter: User account information is verified by the system.
+3. LogInOut: It will do the job to log in and out of the system.
+4. ApproveCandidate: Admin adds the user to the candidate list if the user meets the necessary
+   conditions.
+5. InitiateElection: Start of the election.
+6. DoVote: The user’s voting process.
+7. RemainingTime: Election is continued until the end of the voting.
 8. CountingVotes: Votes are calculated by the system.
-9. ElectionResult : The user displays the voting at the end of the election thanks to the
-   “Result” button.
-   On the Decentralized Voting System homepage, there are Login, Register items needed
-   with the system. Login to the system is done on the Login page, and registration is done on
-   the Register page. In the system, the entire flow of events takes place on the Voting page,
-   where the user can directly select the voting. The information provided by the CurrentVote,
-   RemainingTime, CountingVotes functions can be accessed from the ready page where the
-   Voting function is located. Each of these pages is closed in the system for each user before
-   they are registered to the system. After the users complete the registration and login process in
-   order, the voting step becomes active and provides access to the information.
-   All pages and functions in the system are explained in detail in the System Design section.
+9. ElectionResult: The user displays the voting at the end of the election thanks to
+   the “Result” button.
+
+On the Decentralized Voting System homepage, there are Login, Register items needed
+with the system. Login to the system is done on the Login page, and registration is done on
+the Register page. In the system, the entire flow of events takes place on the Voting page,
+where the user can directly select the voting. The information provided by the
+RemainingTime, CountingVotes functions can be accessed from the ready page where the
+Voting function is located. Each of these pages is closed in the system for each user before
+they are registered to the system. After the users complete the registration and login process in
+order, the voting step becomes active and provides access to the information.
+All pages and functions in the system are explained in detail in the System Design section
 
 # 3 SYSTEM DESIGN
 
 ## 3.1 Use Case Diagram
 
-![useCaseDiagram](https://user-images.githubusercontent.com/47068465/147838476-435387b0-9088-4fd2-a584-49e9ebb9ad64.jpg)
+![useCaseDiagram](https://user-images.githubusercontent.com/47068465/160190123-05e021a5-d7b5-4001-a657-f9995f75b1a4.jpg)
 
 ## 3.2 Architecture Design of DVS
 
-- ### 3.2.1 RegisterRecord
+- ### 3.2.1 Register
 
-Name : Register Record Page
+Name : Register Page
 
 Description : This is the page where users will be registered when they login to the web page.
 
-Inputs : ID/mail and password
+Inputs : User’s Information and MetaMask Wallet
 
 Operations:
 
 - Name: Register()
 - Pre-condition : Connected to site
-- Post-condition : If the admin approves the registration order of the user, it is registered to the system.
+- Post-condition : If the system approves the registration of the user, it is registered to the
+  system.
 
 Flow of Events:
 
@@ -158,62 +163,32 @@ Flow of Events:
 3. S/He fills the application form
 4. S/He clicks the “register” button
 
-- ### 3.2.2 ApproveVoter
+- ### 3.2.2 ConfirmVoter
 
-  Name : Approve Page
+  Name : ConfirmVoter
 
-  Description : Admin checks whether the voter’s information is correct or not.
+  Description : User account information is verified by the system.
 
-  Inputs : None
-
-  Operations:
-
-  - Name: Approve()
-  - Pre-condition : The user has applied to register in the system.
-  - Post-condition : The registration of the user takes place.
-  - Flow of Events:
-
-    - 1. Admin checks the information of the applicant from the list.
-      - a. If the given information is correct
-        - i. Admin approves the form
-        - ii. Admin generates the new online account
-        - iii. Admin generates password for the voter
-    - b. If the given information wrong
-      - i. Admin send mail to voter for the wrong information
-
-- ### 3.2.3 CreateCandidateAccount
-
-  Name : CreateCandidateAccount Page
-
-  Description : Admin creates all election candidates new accounts.
-
-  Inputs : Candidates’ information (ID/mail and password)
+  Inputs : User’s Information and MetaMask Wallet
 
   Operations:
 
-  - Name: Create()
-  - Pre-condition : The candidate is registered in the system.
-  - Post-condition : Admin creates a profile for users who are candidates for election. The user is registered in the system as a candidate.
+  - Name: Confirm()
+  - Pre-condition : Connected to website
+  - Post-condition : If the system approves the registration of the user, it is registered to the system.
 
-  Flow of Events:
-
-  1. Admin clicks “Create Candidate” from the nav bar.
-  2. Admin creates a new form for every candidate.
-  3. Admin fills the form according to candidate’s information.
-  4. Admin clicks the “Create” button.
-  5. System will create an account and password that will be School ID Number.
-
-- ### 3.2.4 LogInOut
+- ### 3.2.3 LogInOut
 
   Name : LogInOut Page
 
-  Description : Users enter the system.
+  Description : Users enter and exit system.
 
   Inputs :
 
-  - Voters: ID/Mail and password
-  - EC: ID/Mail and password
-  - Admin ID and password
+  - Voters: MetaMask Wallet
+
+  - EC: MetaMask Wallet
+  - Admin: MetaMask Wallet
 
   Operations:
 
@@ -223,43 +198,65 @@ Flow of Events:
 
   Flow of Events:
 
-  1. User click “LogIn” button and enter id and password
-     - A. If the id and password is valid, user logs into the system.
-     - B. If the id and password is not valid, screen will give an error message.
-  2. User click “LogOut” button
-     - A. The login screen open
+  - User click “Login” button
 
-- ### 3.2.5 Voting
+  1. User click “Connect with MetaMask” button.
+  2. If connection is not successful, screen will give an error message.
 
-  Name : Voting
+  - User click “Logout” button
 
-  Description : The person who is supported in the election is voted.
+  1. The login screen open
 
-  Inputs : Candidate list.
+- ### 3.2.4 ApproveCandidate
+
+  Name : ApproveCandidate
+
+  Description : If the candidate's information is correct, S/He is added to the system by the Admin.
+
+  Inputs : None
+
+  Flow of Events:
+
+  1. Admin checks the information of the candidate from the list.
+     - A. If the given information is correct
+       - Admin approves the form
+       - Admin adds candidate to the system
+     - B. If the given information wrong
+       - Candidate cannot be added to the system.
+
+- ### 3.2.5 InitiateElection
+
+  Name : InitiateElection
+
+  Description : Election is started on this platform by the admin.
+
+  Inputs : None
+
+  Operations:
+
+  - Name: Initiate()
+  - Pre-condition : The candidates is registered in the system.
+  - Post-condition : Election is done.
+
+  Flow of Events:
+
+  1.  Admin starts election.
+
+- ### 3.2.6 DoVote
+
+  Name : DoVote
+
+  Description : Voter's voting process.
 
   Operations:
 
   - Name: Vote()
   - Pre-condition : The candidate is registered in the system.
-  - Post-condition : Voting takes place.
+  - Post-condition : Voting cast.
 
   Flow of Events:
 
-  1.  Votes for one of the candidates listed on the screen.
-  2.  After completing the game, s/he presses the “Confirm” button.
-
-- ### 3.2.6 CurrentVote
-
-  Name : CurrentVote
-
-  Description : See instant voting results.
-
-  Operations:
-
-  - Pre-condition : The candidate is registered in the system.
-  - Post-condition : When the Current vote option is clicked, how many votes each candidate received is displayed
-
-  Outputs: Total votes cast so far Number of votes received by candidates
+  1. Cast a vote for one of the candidates listed on the screen.
 
 - ### 3.2.7 RemainingTime
 
@@ -315,7 +312,7 @@ Flow of Events:
 
 ## 3.3 Class Diagram
 
-![classDiagram](https://user-images.githubusercontent.com/47068465/147838486-9c6e8aba-b549-4c50-8b7f-ee43b6550d05.jpg)
+![classDiagram](https://user-images.githubusercontent.com/47068465/160191834-80b21001-e9b4-4d7b-8e00-e6c03e6a7e6c.jpg)
 
 As shown in Figure 2, the diagram symbolizes the connection between the systems in the
 DVS project. The Admin class assumes the role of administrator in the system and is
@@ -337,42 +334,56 @@ announcement of votes using the server class.
 
 ## 3.4 Activity Diagram
 
-![activityDiagram](https://user-images.githubusercontent.com/47068465/147838493-f304e22e-e088-42c0-8242-49756529a0f9.jpg)
+![activityDiagram](https://user-images.githubusercontent.com/47068465/160192003-d5036989-79af-4d83-80ea-81cd9160744b.jpg)
 
-This figure shows how scenario creation works as an activity diagram. In the first step, the
-voter registers to the system. The information entered by the users is saved on the server.
-Another step is to create the MetaMask wallet, through which the user will vote, and a
-blockchain is created for each user, thanks to MetaMask. In this way, an environment is
-created for recording the votes cast. As shown in the fifth step, the administrator responsible
-for system Admin logs into the system. Creates the Election Interface. In the sixth step, it
-starts the voting and activates the election interface. The user then logs in and is directed to
-the Election Interface platform to vote. The user votes. His vote is added to the ethereum
-blockchain. Finally, in the ninth step, voting counting is done by the system. The result of the
-election is announced by the admin.
+As shown in Figure 3, the user first becomes a member of the system. In the system, if the
+user's account is approved, he can switch to the LogInOut section. At the same time, a
+candidate profile is created by the admin for the candidate. If you do not become a member of
+the system, it is directed to the function where the re-registration is performed and requests a
+new membership to be created. After the LogInOut process, the voting function is activated
+for the users and the process takes place. Finally, the system announces the collected vote and
+the system end.
+
+## 3.5 Project Diagram
+
+![projectDiagram](https://user-images.githubusercontent.com/47068465/160192220-28d11b89-a61b-40e4-ab49-8dd7ea1d74a3.jpg)
 
 # 4 USER INTERFACE DESIGN
 
 ## 4.1 DVS Home Page
+
 ![dvsHomePage1](https://user-images.githubusercontent.com/47068465/147838500-cb9d467d-09c1-4bc1-9ed2-ac4041ff8dfe.jpg)
 ![dvsHomePage2](https://user-images.githubusercontent.com/47068465/147838502-fc20ede6-ec6a-450c-813e-a4d03e5e5bf2.jpg)
 
-## 4.2 DVS Login-Sign Up-Contact
-![dvsLogin](https://user-images.githubusercontent.com/47068465/147838519-80171e15-840f-47bc-98a6-0e29a70bf939.jpg)
+## 4.2 DVS Login-Register-Contact
+
+![login](https://user-images.githubusercontent.com/47068465/160192393-967b807e-f0bb-4ca2-9dee-69a04c129149.jpg)
+![logout](https://user-images.githubusercontent.com/47068465/160192397-ed61ccd9-428b-4378-8428-831037a1e7ff.jpg)
 
 Login, Sign Up and Contact options are available on the home page of our Online Voting
 site. When the Login option is clicked, the user logs into the system by entering their
-Metamask information, user name and password. When the Sign Up option is clicked, it is
-registered with the Metamask account. When the Contact option is clicked, the admin's
+MetaMask information, user name and password. When the Sign Up option is clicked, it is
+registered with the MetaMask account. When the Contact option is clicked, the admin's
 information is accessed in order to contact the system admin.
 
 ## 4.3 DVS Voting Page
-![dvsVotingPage](https://user-images.githubusercontent.com/47068465/147838520-fa6f152f-1d23-4529-9e5f-baae5c327e69.jpg)
+
+![dvsVotingPage](https://user-images.githubusercontent.com/47068465/160192614-33be662a-db12-4982-a442-e2c4a8d4204c.jpg)
 
 Another page is the voting page. At this stage, click on the 'vote' box under the candidate
 to be selected. Since the votes cast cannot be withdrawn, there will be no return to this page.
 
-## 4.4 DVS Election Result Page
-![dvsElectionResultPage](https://user-images.githubusercontent.com/47068465/147838521-e17c7913-8674-4793-9764-d0d8609a0c1b.jpg)
+## 4.4 DVS Candidates Profiles Page
+
+![candidatesProfilePage](https://user-images.githubusercontent.com/47068465/160192608-df6019ba-3717-4669-bc4a-bd71a5c33262.jpg)
+
+A lot of information about candidates can be found on this page. You can get to know the
+candidate you will vote for better with the name, e-mail address, telephone and other
+explanations.
+
+## 4.5 DVS Election Result Page
+
+![dvsElectionResultPage](https://user-images.githubusercontent.com/47068465/160192603-ec9e7aa8-1066-4454-91a1-a6f92f296822.jpg)
 
 On this page, where the election results will be announced, the candidate with the most
 votes is displayed with their information.
