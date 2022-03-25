@@ -1,39 +1,39 @@
 # Contents
 
-- 1\. [INTRODUCTION.](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#1-introduction)
-  - 1.1 [Purpose of This Document](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#11-purpose-of-this-document)
-  - 1.2 [Scope of the Project](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#12-scope-of-the-project)
-  - 1.3 [Glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#13-glossary)
-  - 1.4 [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#14-references)
-- 2\. [PRODUCT PERSPECTIVE](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#2-product-perspective)
-  - 2.1 [User Characteristics](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#21-user-characteristics)
-    - 2.1.1 [Admin](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#211-admin)
-    - 2.1.1 [Voter](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#212-voter)
-    - 2.1.1 [Candidates](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#211-candidates)
-  - 2.2 [Overview Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#22-overview-requirements)
-- 3\. [SPECIFIC REQUIREMENTS](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#3-specific-requirements)
-  - 3.1 [Interface Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#31-interface-requirements)
-    - 3.1.1 [User Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#311-candidates)
-    - 3.1.2 [Hardware Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#312-hardware-interfaces)
-    - 3.1.3 [Software Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#313-software-interfaces)
-    - 3.1.4 [Communication Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#314-communications-interfaces)
-  - 3.2 [Detailed Description of Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#32-detailed-description-of-functional-requirements)
-    - 3.2.1 [Functional Requirements of the VoterRegistration](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#321-functional-requirements-of-the-voterregistration)
-    - 3.2.2 [Functional Requirements of the ApproveVoter](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#322-functional-requirements-of-the-approvevoter)
-    - 3.2.3 [Functional Requirements of the CreateCandidateAccount](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#323-functional-requirements-of-the-createcandidateaccount)
-    - 3.2.4 [Functional Requirements of the LogInOut](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#324-functional-requirements-of-the-loginout)
-    - 3.2.5 [Functional Requirements of the Voting](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#325-functional-requirements-of-the-voting)
-    - 3.2.6 [Functional Requirements of the CurrentVote](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#326-functional-requirements-of-the-currentvote)
-    - 3.2.7 [Functional Requirements of the RemainingTime](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#327-functional-requirements-of-the-remainingtime)
-    - 3.2.8 [Functional Requirements of the ElectionResult](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#328-functional-requirements-of-the-electionresult)
-    - 3.2.9 [Functional Requirements of the CountingVotes](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#329-functional-requirements-of-the-countingvotes)
-  - 3.3 [Detailed Description of Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#33-detailed-description-of-nonfunctional-requirements)
-    - 3.3.1 [Nonfunctional Requirements of the System Capacity](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#331-nonfunctional-requirements-of-the-system-capacity)
-    - 3.3.2 [Nonfunctional Requirements of the Choosing Browser](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#332-nonfunctional-requirements-of-the-choosing-browser)
-    - 3.3.3 [Nonfunctional Requirements of the System Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#333-nonfunctional-requirements-of-the-system-requirements)
-    - 3.3.4 [Nonfunctional Requirements of the Voting Time](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#334-nonfunctional-requirements-of-the-voting-time)
-- 4\. [DEVELOPING USE CASE](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#4-developing-use-case)
-  - 4.1 [DIAGRAM](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#41-diagram)
+- 1\. [INTRODUCTION.](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#1-introduction>)
+  - 1.1 [Purpose of This Document](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#11-purpose-of-this-document>)
+  - 1.2 [Scope of the Project](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#12-scope-of-the-project>)
+  - 1.3 [Glossary](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#13-glossary>)
+  - 1.4 [References](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#14-references>)
+- 2\. [PRODUCT PERSPECTIVE](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#2-product-perspective>)
+  - 2.1 [User Characteristics](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#21-user-characteristics>)
+    - 2.1.1 [Admin](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#211-admin>)
+    - 2.1.1 [Voter](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#212-voter>)
+    - 2.1.1 [Candidates](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#211-candidates>)
+  - 2.2 [Overview Requirements](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#22-overview-requirements>)
+- 3\. [SPECIFIC REQUIREMENTS](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#3-specific-requirements>)
+  - 3.1 [Interface Requirements](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#31-interface-requirements>)
+    - 3.1.1 [User Interfaces](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#311-candidates>)
+    - 3.1.2 [Hardware Interfaces](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#312-hardware-interfaces>)
+    - 3.1.3 [Software Interfaces](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#313-software-interfaces>)
+    - 3.1.4 [Communication Interfaces](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#314-communications-interfaces>)
+  - 3.2 [Detailed Description of Functional Requirements](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#32-detailed-description-of-functional-requirements>)
+    - 3.2.1 [Functional Requirements of the Register](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#321-functional-requirements-of-the-voterregistration>)
+    - 3.2.2 [Functional Requirements of the ConfirmVoter](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#322-functional-requirements-of-the-approvevoter>)
+    - 3.2.3 [Functional Requirements of the LogInOut](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#323-functional-requirements-of-the-createcandidateaccount>)
+    - 3.2.4 [Functional Requirements of the ApproveCandidate](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#324-functional-requirements-of-the-loginout>)
+    - 3.2.5 [Functional Requirements of the InitiateElection](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#325-functional-requirements-of-the-voting>)
+    - 3.2.6 [Functional Requirements of the DoVote](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#326-functional-requirements-of-the-currentvote>)
+    - 3.2.7 [Functional Requirements of the RemainingTime](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#327-functional-requirements-of-the-remainingtime>)
+    - 3.2.8 [Functional Requirements of the ElectionResult](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#328-functional-requirements-of-the-electionresult>)
+    - 3.2.9 [Functional Requirements of the CountingVotes](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#329-functional-requirements-of-the-countingvotes>)
+  - 3.3 [Detailed Description of Functional Requirements](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#33-detailed-description-of-nonfunctional-requirements>)
+    - 3.3.1 [Nonfunctional Requirements of the System Capacity](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#331-nonfunctional-requirements-of-the-system-capacity>)
+    - 3.3.2 [Nonfunctional Requirements of the Choosing Browser](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#332-nonfunctional-requirements-of-the-choosing-browser>)
+    - 3.3.3 [Nonfunctional Requirements of the System Requirements](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#333-nonfunctional-requirements-of-the-system-requirements>)
+    - 3.3.4 [Nonfunctional Requirements of the Voting Time](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#334-nonfunctional-requirements-of-the-voting-time>)
+- 4\. [DEVELOPING USE CASE](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#4-developing-use-case>)
+  - 4.1 [DIAGRAM](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Requirements-Specification-(SRS)#41-diagram>)
 
 # 1 INTRODUCTION
 
@@ -71,14 +71,17 @@ Voting with DVS is accurate, reliable and fast.
 
 ## 1.3 Glossary
 
-| TERM     | DEFINITION                   |
-| -------- | ---------------------------- |
-| DVS      | Decentralized Voting System  |
-| EC       | Election Candidate           |
-| Ganache  | Personal Ethereum Blockchain |
-| Truffle  | Development Environment      |
-| MetaMask | Cryptocurrency Wallet        |
-| Ethereum | Blockchain                   |
+| TERM      | DEFINITION                       |
+| --------- | -------------------------------- |
+| DVS       | Decentralized Voting System      |
+| EC        | Election Candidate               |
+| Hardhat   | Ethereum Development Environment |
+| React     | Javascript Library               |
+| MetaMask  | Cryptocurrency Wallet            |
+| Ethereum  | Blockchain                       |
+| Next.js   | React Framework                  |
+| Ethers.js | Javascript Library               |
+| Infura    | Blockchain Development Platform  |
 
 ## 1.4 References
 
@@ -177,73 +180,73 @@ them. The requirements to ensure these are listed:
   The election runs on http server. It uses a relational database and blockchain database to
   keep track of the polls.
 - ### 3.1.4 Communications Interfaces
-  Communication interfaces include HTTP server hosted on Ganache Truffle Suite.
-  Ganache is communicating with MetaMask.
-  MetaMask is communicating with Ethereum Blockchain
+  Invoke Composite protocol smart contracts using traditional HTTP requests, using
+  Infura as the bridge between the Ethereum network and the system.MetaMask is using
+  for signup/in to the system via ethers.js. Hardhat will compile and deploy our smart
+  contract to the node that Infura initiate for us.
 
 ## 3.2 Detailed Description of Functional Requirements
 
-- ### 3.2.1 Functional Requirements of the VoterRegistration
+- ### 3.2.1 Functional Requirements of the Register
 
-  | VoterRegistration |                                                                                                                                                   |
-  | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-  | **Element**       | **Details**                                                                                                                                       |
-  | Purpose           | In order to use system, the voters must register                                                                                                  |
-  | Inputs            | User’s university account: ID/mail and password                                                                                                   |
-  | Process           | 1. Voters enters the system <br>2. He clicks the “register now” button<br>3. He fills the application form <br>4. He clicks the “register” button |
-  | Output            | If the information is correctly entered the system prints a successful message.                                                                   |
-  |                   | Otherwise, it prints error message                                                                                                                |
+  | Register    |                                                                                                                                                   |
+  | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+  | **Element** | **Details**                                                                                                                                       |
+  | Purpose     | This is the page where users will be registered when they login to the web page.                                                                  |
+  | Inputs      | User’s Information and MetaMask Wallet                                                                                                            |
+  | Process     | 1. Voters enters the system <br>2. He clicks the “register now” button<br>3. He fills the application form <br>4. He clicks the “register” button |
+  | Output      | If the information is correctly entered the system prints a successful message.                                                                   |
+  |             | Otherwise, it prints error message                                                                                                                |
 
-- ### 3.2.2 Functional Requirements of the ApproveVoter
+- ### 3.2.2 Functional Requirements of the ConfirmVoter
 
-  | ApproveVoter |                                                                                                                                                                                                                                                                                                                                                                                       |
-  | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-  | **Element**  | **Details**                                                                                                                                                                                                                                                                                                                                                                           |
-  | Purpose      | Admin checks whether the voter’s information is correct or not.                                                                                                                                                                                                                                                                                                                       |
-  | Inputs       | None                                                                                                                                                                                                                                                                                                                                                                                  |
-  | Process      | <ul><li>Admin checks the information of the applicant from the list.<ul><li>If the given information is correct<ul><li>Admin approves the form</li><li>Admin generates the new online account</li><li>Admin generates password for the voter</li></ul></li><li>If the given information wrong<ul><li>Admin send mail to voter for the wrong information</li></ul></li></ul></li></ul> |
-  | Output       | If the information is correctly entered the system prints a successful message.                                                                                                                                                                                                                                                                                                       |
-  |              | Otherwise, it prints error message                                                                                                                                                                                                                                                                                                                                                    |
+  | ConfirmVoter |                                                               |
+  | ------------ | ------------------------------------------------------------- |
+  | **Element**  | **Details**                                                   |
+  | Purpose      | User account information is verified by the system.           |
+  | Inputs       | User’s Information and MetaMask Wallet                        |
+  | Process      | System checks the information of the applicant from the list. |
+  | Output       | None                                                          |
 
-- ### 3.2.3 Functional Requirements of the CreateCandidateAccount
+- ### 3.2.3 Functional Requirements of the LogInOut
 
-  | CreateCandidateAccount |                                                                                                                                                                                                                                                                                                                                         |
-  | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-  | **Element**            | **Details**                                                                                                                                                                                                                                                                                                                             |
-  | Purpose                | Admin creates all election candidates new accounts                                                                                                                                                                                                                                                                                      |
-  | Inputs                 | Candidates’ information.                                                                                                                                                                                                                                                                                                                |
-  | Process                | <ul><li>1. Admin clicks “Create Candidate” from the nav bar.</li><li>2. Admin creates a new form for every candidate.</li><li>3. Admin fills the form according to candidate’s information.</li><li>4. Admin clicks the “Create” button</li><li>5. System will create an account and password that will be School ID Number. </li></ul> |
-  | Output                 | Admin sends candidate’s information via mail                                                                                                                                                                                                                                                                                            |
+  | LogInOut    |                                                                                                                                                                                                                     |
+  | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+  | **Element** | **Details**                                                                                                                                                                                                         |
+  | Purpose     | Users enter the system.                                                                                                                                                                                             |
+  | Inputs      | Voters: MetaMask Wallet EC: MetaMask Wallet Admin: MetaMask Wallet                                                                                                                                                  |
+  | Process     | <ul><li>A. User click “Connect with MetaMask” button </li><li>B. If connection is not successful, screen will give an error message.</li><li>1. User click “Logout” button</li><li>The login screen opens</li></ul> |
+  | Output      | None                                                                                                                                                                                                                |
 
-- ### 3.2.4 Functional Requirements of the LogInOut
+- ### 3.2.4 Functional Requirements of the ApproveCandidate
 
-  | LogInOut    |                                                                                                                                                                                                                                                                                                                               |
-  | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-  | **Element** | **Details**                                                                                                                                                                                                                                                                                                                   |
-  | Purpose     | Users enter the system                                                                                                                                                                                                                                                                                                        |
-  | Inputs      | <ul><li>Voters: ID/Mail and password</li><li>EC: ID/Mail and password</li><li>Admin ID and password</li></ul>                                                                                                                                                                                                                 |
-  | Process     | <ul><li>1. User click “log in” button and enter id and password</li><ul><li>A. If the id and password is valid, user logs into the system.</li><li>B. If the id and password is not valid, screen will give an error message.</li></ul><li>2. User click “log out” button<ul><li>A. The login screen open</li></ul></li></ul> |
-  | Output      | None                                                                                                                                                                                                                                                                                                                          |
+  | ApproveCandidate |                                                                                                                                                                                                                                                                                                                                         |
+  | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+  | **Element**      | **Details**                                                                                                                                                                                                                                                                                                                             |
+  | Purpose          | If the candidate's information is correct, S/He is added to the system by the Admin.                                                                                                                                                                                                                                                    |
+  | Inputs           | None                                                                                                                                                                                                                                                                                                                                    |
+  | Process          | <ul><li>Admin checks the information of the candidate from the list.</li><ul><li>A. If the given information is correct</li><ul><li>i. Admin approves the form</li>ii. Admin adds candidate to the system<li></li></ul><li>B. If the given information wrong<ul><li>i. Candidate cannot be added to the system</li></ul></li></ul></ul> |
+  | Output           | The user has added to the system.                                                                                                                                                                                                                                                                                                       |
 
-- ### 3.2.5 Functional Requirements of the Voting
+- ### 3.2.5 Functional Requirements of the InitiateElection
 
-  | Voting      |                                                                            |
-  | ----------- | -------------------------------------------------------------------------- |
-  | **Element** | **Details**                                                                |
-  | Purpose     | The person who is supported in the election is voted.                      |
-  | Inputs      | Candidate list                                                             |
-  | Process     | One of the candidates is selected from the list that appears on the screen |
-  | Output      | Voted candidate                                                            |
+  | InitiateElection |                                                    |
+  | ---------------- | -------------------------------------------------- |
+  | **Element**      | **Details**                                        |
+  | Purpose          | Election is started on this platform by the admin. |
+  | Inputs           | None                                               |
+  | Process          | Admin starts election.                             |
+  | Output           | Election is started.                               |
 
-- ### 3.2.6 Functional Requirements of the CurrentVote
+- ### 3.2.6 Functional Requirements of the DoVote
 
-  | CurrentVote |                                                                                               |
-  | ----------- | --------------------------------------------------------------------------------------------- |
-  | **Element** | **Details**                                                                                   |
-  | Purpose     | See instant voting results                                                                    |
-  | Inputs      | Votes so far.                                                                                 |
-  | Process     | When the Current vote option is clicked, how many votes each candidate received is displayed. |
-  | Output      | Total votes cast so far, Number of votes received by candidates                               |
+  | DoVote      |                                                             |
+  | ----------- | ----------------------------------------------------------- |
+  | **Element** | **Details**                                                 |
+  | Purpose     | Voter's voting process.                                     |
+  | Inputs      | Candidate Public Address                                    |
+  | Process     | Cast a vote for one of the candidates listed on the screen. |
+  | Output      | The vote is recorded                                        |
 
 - ### 3.2.7 Functional Requirements of the RemainingTime
 
@@ -367,4 +370,5 @@ Events:
    approval, he must contact the election administration.
 
 ## 4.1 DIAGRAM
-![diagram](https://user-images.githubusercontent.com/47068465/145644900-9b8228a7-b408-4921-959c-fb13a4755bba.jpg)
+
+![diagram](https://user-images.githubusercontent.com/47068465/160196653-b84429ce-0df0-48f8-8734-2fe0ee5a076d.jpg)
