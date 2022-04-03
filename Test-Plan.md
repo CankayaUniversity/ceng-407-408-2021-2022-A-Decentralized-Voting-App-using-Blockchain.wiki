@@ -1,6 +1,6 @@
 # Table of Contents
 
-- 1\. [INTRODUCTION.](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#1-introduction>)
+- 1\. [INTRODUCTION.](#1-introduction)
   - 1.1 [Version Control](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#11-purpose>)
   - 1.4 [Overview](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#14-definitions-and-acronyms>)
   - 1.2 [Scope](<https://github.com/CankayaUniversity/ceng-407-408-2021-2022-A-Decentralized-Voting-App-using-Blockchain/wiki/Software-Design-Description-(SDD)#12-scope>)
