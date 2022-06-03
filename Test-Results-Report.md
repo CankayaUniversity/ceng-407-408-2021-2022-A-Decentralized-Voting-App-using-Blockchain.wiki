@@ -1,20 +1,20 @@
 # Table of Contents
 
 - 1\. [INTRODUCTION.](#1-introduction)
-  - 1.1 [Purpose](#version-control)
-  - 1.2 [Scope](#scope)
-  - 1.3 [View of Document](#terminology)
-  - 1.4 [Definitions and Acronyms](#overview)
-- 2\. [TEST ACTIVITIES](#2-features-to-be-tested)
+  - 1.1 [Purpose](#11-purpose)
+  - 1.2 [Scope](#12-scope)
+  - 1.3 [View of Document](#13-view-of-document)
+  - 1.4 [Definitions and Acronyms](#14-definitions-and-acronyms)
+- 2\. [TEST ACTIVITIES](#2-test-activities)
   - 2.1 [Sign-Up (SGU)](#21-sign-up-sgu)
   - 2.2 [Sign-In (SGI)](#22-sign-in-sgi)
   - 2.3 [Add User (AU)](#23-add-user-au)
   - 2.4 [Initiate Election (IE)](#24-initiate-election-ie)
   - 2.5 [Do Vote (DV)](#25-do-vote-dv)
   - 2.6 [Election Result (ER)](#26-election-result-er)
-- 3\. [ITEMS TO BE TESTED AND INDIRECTLY TESTED](#3-item-passfail-criteria)
-  - 3.1 [Complete Criteria of The Tests](#31-exit-criteria)
-  - 3.1 [Test Reporting And Data Saving](#31-exit-criteria)
+- 3\. [ITEMS TO BE TESTED AND INDIRECTLY TESTED](#3-items-to-be-tested-and-indirectly-tested)
+  - 3.1 [Complete Criteria of The Tests](#31-complete-criteria-of-the-tests)
+  - 3.1 [Test Reporting And Data Saving](#32-test-reporting-and-data-saving)
 
 # 1 INTRODUCTION
 
